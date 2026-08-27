@@ -1,0 +1,2 @@
+question_id,date_raised,question,why_it_matters,who_can_answer,status,date_resolved,resolution
+EXAMPLE-Q1,(fill in),(fill in — e.g. 'What is the remaining term on the Oracle enterprise licensing agreement referenced in constraints/budget-assumptions.md?'),(fill in — what decision depends on the answer),(fill in — e.g. QA Manager / Aurora finance contact),(open/answered),(fill in),(fill in)

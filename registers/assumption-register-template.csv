@@ -1,0 +1,2 @@
+assumption_id,date_raised,statement,basis,confidence,impact_if_wrong,status,raised_by
+EXAMPLE-A1,(fill in),(fill in — e.g. 'Assume weekend volume is materially lower than the weekday profile in workload/transaction-volume.csv'),"(fill in — what evidence, or lack of it, supports this)",(low/medium/high),(fill in),(open/confirmed/rejected),(fill in)

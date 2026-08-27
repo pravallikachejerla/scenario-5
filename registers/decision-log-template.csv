@@ -1,0 +1,2 @@
+decision_id,date,decision,made_by,rationale,supersedes,prompt_reference
+EXAMPLE-D1,(fill in),(fill in — e.g. 'QA Manager approved narrowing the comparison to 3 of the 5 candidate directions for phase 1'),(fill in),(fill in),"(fill in — prior decision id, if any)",(fill in — which soma-test-prompts/s5 prompt this came from)

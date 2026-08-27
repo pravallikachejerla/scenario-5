@@ -1,0 +1,11 @@
+source_id,file_path,category,description
+SRC-001,architecture/current-state-architecture.md,architecture,Current-state Meridian platform architecture
+SRC-002,architecture/candidate-approaches-context.md,architecture,Neutral background on the 5 required modernisation directions
+SRC-003,inventory/systems-inventory.csv,inventory,18 internal systems/infrastructure components
+SRC-004,inventory/integrations-inventory.csv,inventory,40 internal/external integrations
+SRC-005,workload/transaction-volume.csv,workload,"Hourly order-intake profile, JP+EU, representative weekday"
+SRC-006,workload/workload-profile.md,workload,Narrative workload/latency/batch observations
+SRC-007,team/skills-matrix.csv,team,"Team skill areas, headcount, proficiency"
+SRC-008,constraints/security-constraints.md,constraints,Security/network/access constraints
+SRC-009,constraints/budget-assumptions.md,constraints,Budget envelope and cost-sensitive constraints
+SRC-010,constraints/regulatory-summary.md,constraints,"JP/EU regulatory summary (illustrative, not real guidance)"

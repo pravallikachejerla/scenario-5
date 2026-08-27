@@ -1,0 +1,41 @@
+integration_id,name,category,protocol,direction,primary_module,region,sla_ms_p95,criticality,caches_reference_data,contract_versioned_independently
+INT-001,Payment Provider A,Payment,Synchronous REST,Outbound,invoicing,JP,300,high,no,no
+INT-002,Payment Provider B,Payment,Synchronous REST,Outbound,invoicing,JP,300,high,yes,yes
+INT-003,Carrier / Logistics Provider A,Carrier / Logistics,SOAP,Outbound,fulfilment-routing,Global,800,critical,yes,no
+INT-004,Carrier / Logistics Provider B,Carrier / Logistics,SOAP,Outbound,fulfilment-routing,JP,800,high,yes,yes
+INT-005,Carrier / Logistics Provider A,Carrier / Logistics,Synchronous REST,Outbound,fulfilment-routing,Global,2000,critical,no,no
+INT-006,Carrier / Logistics Provider B,Carrier / Logistics,Synchronous REST,Outbound,fulfilment-routing,EU,2000,critical,no,yes
+INT-007,Tax calculation Provider A,Tax calculation,Synchronous REST,Outbound,invoicing,EU,2000,critical,no,no
+INT-008,Tax calculation Provider B,Tax calculation,Synchronous REST,Outbound,invoicing,JP,800,critical,yes,no
+INT-009,Customs / Trade compliance Provider A,Customs / Trade compliance,File-drop (SFTP),Outbound,fulfilment-routing,Global,500,high,no,no
+INT-010,Customs / Trade compliance Provider B,Customs / Trade compliance,File-drop (SFTP),Outbound,fulfilment-routing,EU,1200,medium,no,no
+INT-011,Warehouse Management Provider A,Warehouse Management,Synchronous REST,Bidirectional,inventory-allocation,JP,800,high,no,yes
+INT-012,Warehouse Management Provider B,Warehouse Management,Synchronous REST,Bidirectional,inventory-allocation,JP,800,medium,yes,yes
+INT-013,ERP (finance) Provider A,ERP (finance),File-drop (SFTP),Outbound,invoicing,EU,800,critical,no,no
+INT-014,ERP (finance) Provider B,ERP (finance),File-drop (SFTP),Outbound,invoicing,EU,800,medium,no,no
+INT-015,ERP (finance) Provider A,ERP (finance),SOAP,Bidirectional,invoicing,JP,1200,high,no,yes
+INT-016,ERP (finance) Provider B,ERP (finance),SOAP,Bidirectional,invoicing,JP,2000,high,yes,no
+INT-017,CRM Provider A,CRM,Synchronous REST,Bidirectional,order-capture,EU,1200,medium,no,no
+INT-018,CRM Provider B,CRM,Synchronous REST,Bidirectional,order-capture,EU,800,high,no,no
+INT-019,Marketplace channel Provider A,Marketplace channel,Synchronous REST,Bidirectional,order-capture,Global,800,high,yes,no
+INT-020,Marketplace channel Provider B,Marketplace channel,Synchronous REST,Bidirectional,order-capture,JP,1200,critical,no,yes
+INT-021,Marketplace channel Provider A,Marketplace channel,File-drop (SFTP),Inbound,order-capture,JP,300,high,no,no
+INT-022,Marketplace channel Provider B,Marketplace channel,File-drop (SFTP),Inbound,order-capture,Global,1200,critical,yes,no
+INT-023,Fraud screening Provider A,Fraud screening,Synchronous REST,Outbound,order-capture,JP,2000,medium,no,no
+INT-024,Fraud screening Provider B,Fraud screening,Synchronous REST,Outbound,order-capture,EU,1200,high,no,no
+INT-025,Product Information Mgmt Provider A,Product Information Mgmt,Synchronous REST,Inbound,pricing-engine,EU,500,high,no,no
+INT-026,Product Information Mgmt Provider B,Product Information Mgmt,Synchronous REST,Inbound,pricing-engine,EU,1200,critical,yes,no
+INT-027,Contract pricing (B2B) Provider A,Contract pricing (B2B),File-drop (SFTP),Inbound,pricing-engine,JP,2000,medium,yes,yes
+INT-028,Contract pricing (B2B) Provider B,Contract pricing (B2B),File-drop (SFTP),Inbound,pricing-engine,EU,2000,critical,no,no
+INT-029,Returns portal Provider A,Returns portal,Synchronous REST,Bidirectional,returns-processing,Global,1200,high,no,no
+INT-030,Returns portal Provider B,Returns portal,Synchronous REST,Bidirectional,returns-processing,EU,2000,medium,no,yes
+INT-031,Customer notifications (email/SMS) Provider A,Customer notifications (email/SMS),Synchronous REST,Outbound,fulfilment-routing,EU,2000,medium,yes,no
+INT-032,Customer notifications (email/SMS) Provider B,Customer notifications (email/SMS),Synchronous REST,Outbound,fulfilment-routing,JP,300,high,yes,no
+INT-033,Regulatory reporting (JP) Provider A,Regulatory reporting (JP),File-drop (SFTP),Outbound,invoicing,EU,800,critical,yes,no
+INT-034,Regulatory reporting (JP) Provider B,Regulatory reporting (JP),File-drop (SFTP),Outbound,invoicing,EU,800,medium,no,no
+INT-035,Regulatory reporting (EU) Provider A,Regulatory reporting (EU),File-drop (SFTP),Outbound,invoicing,EU,2000,high,no,no
+INT-036,Regulatory reporting (EU) Provider B,Regulatory reporting (EU),File-drop (SFTP),Outbound,invoicing,JP,300,critical,yes,no
+INT-037,Identity / SSO Provider A,Identity / SSO,SAML,Bidirectional,admin-console,EU,800,critical,no,no
+INT-038,Identity / SSO Provider B,Identity / SSO,SAML,Bidirectional,admin-console,EU,500,medium,no,yes
+INT-039,Business Intelligence extract Provider A,Business Intelligence extract,File-drop (SFTP),Outbound,reporting-batch,Global,2000,medium,yes,no
+INT-040,Business Intelligence extract Provider B,Business Intelligence extract,File-drop (SFTP),Outbound,reporting-batch,EU,2000,high,yes,no

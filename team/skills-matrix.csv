@@ -1,0 +1,16 @@
+skill_area,team,headcount_with_skill,proficiency_level,notes
+Java 8 (monolith maintenance),engineering,22,expert,"core team, 10+ yrs avg on this codebase"
+Java 17 / modern JVM ecosystem,engineering,22,novice-to-intermediate,some exposure via side projects only
+Oracle PL/SQL,engineering,14,expert,DBA team + senior engineers
+Kubernetes / container orchestration,engineering,22,novice,2 engineers have production K8s experience elsewhere
+Docker / containerisation basics,engineering,22,intermediate,"used in dev/CI, not production"
+Event streaming (Kafka or similar),engineering,22,novice,no production experience; 1 engineer has done a course
+REST/SOAP integration development,engineering,22,expert,"core competency, ~40 integrations maintained today"
+CI/CD pipeline engineering,engineering,8,intermediate,"Jenkins-based, limited automation beyond build+test"
+Infrastructure-as-code (Terraform/Ansible),platform,6,novice,on-prem VM provisioning still largely manual
+Cloud platform experience (any major provider),platform,6,novice-to-intermediate,"2 platform engineers have public-cloud certifications, no production use here"
+Site reliability / on-call practice,operations,10,intermediate,"runbook-driven, manual intervention assumed"
+Distributed tracing / observability tooling,operations,10,novice,"centralised logs only today, no tracing"
+Data migration / ETL at scale,engineering,8,intermediate,"experience with batch ETL, not live cutover migrations"
+Security engineering / appsec,security,4,intermediate,"part of a shared group security function, not embedded in this team"
+Regulatory/compliance liaison (JP+EU),governance,3,intermediate,"legal/compliance partners, not engineers"

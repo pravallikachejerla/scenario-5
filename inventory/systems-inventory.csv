@@ -1,0 +1,19 @@
+system_id,name,category,technology,hosting,primary_modules,criticality,notes
+SYS-001,Meridian Order Platform (monolith),core-application,Java 8,on-prem VM (Tokyo+Frankfurt),all modules,critical,no independent scaling from application tier
+SYS-002,Oracle 19c RAC — primary schema,database,Oracle 19c,on-prem VM (Tokyo+Frankfurt),all modules,critical,no independent scaling from application tier
+SYS-003,Oracle DR replica (async),database,Oracle 19c,on-prem VM (DR site),all modules,high,single point of failure per data centre
+SYS-004,Batch scheduler (cron-based),scheduling,in-house,on-prem VM,reporting-batch,high,
+SYS-005,Admin console web tier,internal-ui,JSP/Struts,on-prem VM,admin-console,medium,
+SYS-006,Central log aggregation,observability,Splunk-compatible,on-prem VM,all modules,medium,
+SYS-007,File-drop SFTP gateway,integration-infra,in-house,on-prem VM (Tokyo),"fulfilment-routing, invoicing",high,config drift observed between DCs in past audits
+SYS-008,Session store (in-process),runtime-state,Java heap,on-prem VM,order-capture,critical,
+SYS-009,Nightly reconciliation batch suite,batch-jobs,Java 8,on-prem VM,reporting-batch,high,capacity headroom not formally documented
+SYS-010,Enterprise scheduler UI,internal-ui,JSP/Struts,on-prem VM,admin-console,low,
+SYS-011,Tax calculation module (embedded),domain-library,Java 8,in-process (invoicing),invoicing,critical,
+SYS-012,Warehouse allocation cache,cache,in-process (Ehcache),on-prem VM,inventory-allocation,high,config drift observed between DCs in past audits
+SYS-013,Partner EDI translator,integration-infra,in-house,on-prem VM (Frankfurt),order-capture,medium,single point of failure per data centre
+SYS-014,Reporting data mart (read replica),database,Oracle 19c,on-prem VM,reporting-batch,medium,"manual failover procedure, not automated"
+SYS-015,CI build server,dev-tooling,Jenkins,on-prem VM,all modules,medium,no independent scaling from application tier
+SYS-016,Config management (properties files),config,flat files,on-prem VM (per node),all modules,medium,capacity headroom not formally documented
+SYS-017,VPN gateway (integration partners),network-infra,hardware appliance,on-prem (both DCs),"fulfilment-routing, invoicing",high,"manual failover procedure, not automated"
+SYS-018,Identity/auth service (internal),auth,LDAP,on-prem VM,"admin-console, order-capture",critical,
